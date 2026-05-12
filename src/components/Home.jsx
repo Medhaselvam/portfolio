@@ -60,7 +60,7 @@ const Home = () => {
 
           {/* Resume Button */}
       <a
-  href="/resume/Medha_S.pdf"
+  href="/resume/Medha_S Resume.pdf"
   download="Medha_Resume.pdf"
 >
   <div className="flex justify-center md:justify-start mb-8">
